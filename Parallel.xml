@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="C:/Testng_Batch7/Testng_Btach7/src/test/java/login">
+        <classes>
+            <class name="login.Dataprovider">
+            <methods><include name="login"/>
+            </methods>
+        </class>
+            <class name="login.loginexample">
+                <methods>
+                    <include name="Home"/>
+                    <include name="productpage"/>
+                    <include name="cart"/>
+                    <include name="Checkout"/>
+                    <include name="Order"/>
+                    <include name="logout"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
